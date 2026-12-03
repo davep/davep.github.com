@@ -1,9 +1,9 @@
 ---
-title: Documenting textual-fspicker (plus a TIL)
+title: "Documenting textual-fspicker (plus a TIL)"
 category: Coding
-tags: Python, textual, documentation, GitHub, MkDocs, mkdocstrings, gh-pages
-date: 2025-02-28 11:45:00 +0000
-cover: /attachments/2025/02/28/good.webp
+tags: [GitHub, MkDocs, Python, documentation, gh-pages, mkdocstrings, textual, textual-fspicker]
+date: "2025-02-28 11:45:00 +0000"
+cover: "/attachments/2025/02/28/good.webp"
 show_toc: false
 ---
 
