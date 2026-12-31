@@ -2,7 +2,7 @@
 title: "Guides - A new GUI Norton Guide reader"
 date: "2026-12-30 16:30:03+0000"
 category: Coding
-tags: [Coding, GUI, Linux, "Norton Guide", Rust, Windows, macOS]
+tags: [Coding, GUI, Guides, Linux, "Norton Guide", Rust, Windows, macOS]
 cover: "/attachments/2026/12/30/guides-social-banner.webp"
 ---
 
