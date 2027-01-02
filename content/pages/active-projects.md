@@ -50,6 +50,13 @@ what the resulting [abstract syntax
 tree](https://docs.python.org/3/library/ast.html) and
 [bytecode](https://docs.python.org/3/library/dis.html) looks like.
 
+## Guides
+
+![Guides](/attachments/active-projects/guides-social-banner.webp#centre)
+
+[Guides](https://github.com/davep/guides) is a cross-platform GUI Norton
+Guide reader.
+
 ## Hike
 
 ![Hike](/attachments/active-projects/hike-social-banner.webp#centre)
